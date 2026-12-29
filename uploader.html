@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uploader</title>
+<style>
+  :root {
+    color-scheme: dark light;
+    --bg: #171310;
+    --ink: #fff3e6;
+    --ink-soft: #b09a88;
+    --accent: #ff7a3c;
+    --line: #33291f;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #fbf7f3;
+      --ink: #1d1712;
+      --ink-soft: #6d5c4e;
+      --accent: #c2430d;
+      --line: #e8ddd3;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 3rem 1.25rem 5rem;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 40rem; margin: 0 auto; }
+  .back { color: var(--ink-soft); text-decoration: none; font-size: .9rem; }
+  .back:hover { color: var(--accent); }
+  h1 { font-size: 1.9rem; letter-spacing: -0.02em; margin: 1.5rem 0 .35rem; }
+  .updated { color: var(--ink-soft); font-size: .9rem; margin: 0 0 2.5rem; }
+  h2 { font-size: 1.05rem; margin: 2.25rem 0 .5rem; }
+  a { color: var(--accent); }
+  .lede {
+    border-left: 3px solid var(--accent);
+    padding: .1rem 0 .1rem 1rem;
+    margin: 2rem 0;
+    font-size: 1.05rem;
+  }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+    color: var(--ink-soft); font-size: .9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>Uploader</h1>
+<p>Uploader is a small private desktop program. It uploads finished videos to a handful of YouTube channels that belong to its maker, and schedules them for publication.</p>
+
+<h2>What it does</h2>
+<p>The program runs on the maker's own computer and only when the maker starts it. For each video it uploads the file as private, then sets the title, description, tags, category, thumbnail and publication time. Before uploading, it reads the list of videos already on the channel, so that nothing is uploaded twice.</p>
+
+<h2>Who can use it</h2>
+<p>Only the maker, for their own channels. The program is not offered to other people and there is nothing to sign up for.</p>
+
+<h2>YouTube</h2>
+<p>Uploader uses YouTube API Services. By using Uploader, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+
+<footer><a href="uploader-privacy.html">Privacy policy</a> · Contact: <a href="mailto:uyuyanaslanstudio@gmail.com">uyuyanaslanstudio@gmail.com</a></footer>
+</main>
+</body>
+</html>
