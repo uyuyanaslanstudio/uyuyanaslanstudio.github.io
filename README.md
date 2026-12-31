@@ -44,6 +44,12 @@ Copy `blastaway.html` (a game) or `fitaway.html` (an app), change the title, the
 > titles have shipped with the wrong version of this section. Check what the
 > app actually does, then write that.
 
+> **Say what Android's own backup does.** Unless an app's manifest sets
+> `android:allowBackup="false"`, Android may copy its saved data to the user's
+> own Google account, so a page may not say the data is stored *only* on the
+> phone. Every app page says so since 31 December 2026, checked against the
+> release APKs. Check it for each new title.
+
 > **Verify the internet claim before you publish a page.** Every page says the
 > app "is not granted the INTERNET permission". That was checked against
 > BlastAway's actual release bundle — not against its source, and not by
